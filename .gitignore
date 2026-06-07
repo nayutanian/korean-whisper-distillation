@@ -1,0 +1,9 @@
+__pycache__/
+*.pyc
+*.wav
+*_earcanal.wav
+.DS_Store
+venv/
+.venv/
+model/
+kd2_small_best.zip
